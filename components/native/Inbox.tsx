@@ -1,0 +1,3 @@
+'use client';
+import {useState} from 'react';
+export default function Inbox(){const [msg,set]=useState('');return <form data-shipsite-contact onSubmit={async e=>{e.preventDefault();const f=e.currentTarget;set('Sending…');try{const r=await fetch('/api/_site/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});if(!r.ok)throw Error();f.reset();set('Message sent.')}catch{set('Not sent. Please try again.')}}}><label>Your email<input name="email" type="email" required/></label><label>Message<textarea name="message" required/></label><button>Send message</button><p role="status">{msg}</p></form>}

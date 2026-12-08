@@ -8,22 +8,6 @@
       "label": "Practice a line free",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Choose monthly Practice Plus",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "practice-plus",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose yearly Practice Plus",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "practice-plus-yearly",
-      "provider": "stripe"
     }
   ],
   "sections": [

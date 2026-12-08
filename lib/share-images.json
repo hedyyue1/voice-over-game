@@ -1,1 +1,8 @@
-{}
+{
+  "/images/reading.png": {
+    "src": "/images/derived/share/reading.99f25b60.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "99f25b60e87e475f8214933a54ab2f9cd821a17840a54a26863543297ad6639a"
+  }
+}
