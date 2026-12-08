@@ -1,0 +1,151 @@
+{
+  "title": "Voice Over Game Pricing: Free and Practice Plus",
+  "description": "Check Voice Over Game pricing for free line practice and Practice Plus, including scene access, monthly billing, and yearly savings.",
+  "h1": "Voice Over Game Pricing",
+  "heroText": "Voice Over Game pricing gives you a choice: practice a line for free, or choose Practice Plus for structured character scenes.",
+  "ctas": [
+    {
+      "label": "Practice a line free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Choose monthly Practice Plus",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "practice-plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose yearly Practice Plus",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "practice-plus-yearly",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose a plan",
+      "body": "",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Record a line and compare takes before committing to scene practice."
+        },
+        {
+          "title": "Practice Plus",
+          "body": "$4.99 a month. Recommended if you want to try guided practice without paying for a year upfront."
+        },
+        {
+          "title": "Practice Plus",
+          "body": "$4.16 a month, billed $49.90 a year. Save 17% compared with paying monthly. For regular practice across the year."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare scene access",
+      "body": "",
+      "table": {
+        "caption": "Practice features by plan",
+        "columns": [
+          "Feature",
+          "Free",
+          "Practice Plus"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Paid scenes per month",
+              "Not included",
+              "4"
+            ]
+          },
+          {
+            "cells": [
+              "Steps per scene",
+              "Not included",
+              "3"
+            ]
+          },
+          {
+            "cells": [
+              "Prompts per scene",
+              "Not included",
+              "3"
+            ]
+          },
+          {
+            "cells": [
+              "Scenes refreshed per month",
+              "Not included",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "operator",
+      "title": "Checkout and cancellation",
+      "body": "Secure checkout and cancellation anytime. Voice Over Game is an independent site run by its owner."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does my subscription renew?",
+      "answer": "Your next payment is due when your selected billing period ends."
+    },
+    {
+      "question": "Will I still be charged if I cancel?",
+      "answer": "Cancel before renewal to stop the next charge."
+    },
+    {
+      "question": "How do I request a refund?",
+      "answer": "Use the [billing contact form](/contact/) with your payment reference and what went wrong. If we can’t deliver what you paid for, we’ll refund the payment."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Voice Over Game Pricing",
+    "url": "https://site.example/pricing/",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "url": "https://site.example/pricing/",
+        "name": "Voice Over Game Pricing",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does my subscription renew?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your next payment is due when your selected billing period ends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I still be charged if I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel before renewal to stop the next charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I request a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the billing contact form with your payment reference and what went wrong. If we can’t deliver what you paid for, we’ll refund the payment."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "title": "Voice Over Game: Free Solo Voice Acting Practice",
+  "description": "Play Voice Over Game free. Pick a line of English dialogue, record it twice, and replay either take in your browser.",
+  "h1": "Voice Over Game",
+  "heroText": "Voice Over Game is free solo voice acting practice with English dialogue already on the page. No account needed.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "practice",
+      "title": "Record a scene",
+      "body": "Record the selected script line with your microphone. The tool keeps the two latest playable takes for that line, so you can start playback from the beginning of either take instead of judging your last read from memory."
+    },
+    {
+      "id": "how-to-practice",
+      "title": "From script to playback",
+      "body": "Give yourself a moment to read the exchange before you speak. Knowing what the other character just said gives your first read something to respond to.",
+      "steps": [
+        {
+          "title": "Pick your line",
+          "body": "Start with a short reply rather than a whole speech. Read the preceding dialogue silently, then select the line you actually want to perform; you don’t need to voice the other part."
+        },
+        {
+          "title": "Allow microphone access",
+          "body": "Your browser asks when you start recording. If you decline, you can still read the script; to record later, check the microphone permission for this site before trying again."
+        },
+        {
+          "title": "Finish the thought",
+          "body": "Say the line through to the final word before ending the recording. Leave a small beat after the last syllable so you don’t have to guess whether the ending made it into the take."
+        },
+        {
+          "title": "Give the read a target",
+          "body": "Picture where the other character is standing. A reply across a room and a reply to someone at your elbow are different jobs, even when the words stay the same."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Try Lane’s reply",
+      "body": "The sample uses original English dialogue from [Oscar Wilde’s The Importance of Being Earnest, Act I](https://www.gutenberg.org/files/844/844-h/844-h.htm), checked December 7, 2026. It excerpts the exchange and separates the speakers for practice; the quoted words are unchanged.",
+      "items": [
+        {
+          "title": "Algernon’s cue",
+          "body": "“Did you hear what I was playing, Lane?” The piano has stopped and Algernon has come into the room where Lane is arranging tea. Treat the question as something Lane hears in the middle of a task."
+        },
+        {
+          "title": "Lane’s line",
+          "body": "“I didn’t think it polite to listen, sir.” Lane answers a question about hearing with an answer about manners. Decide whether he wants Algernon to drop the subject or notice the dodge."
+        },
+        {
+          "title": "What to picture",
+          "body": "Put the tea table between them. Lane can keep his attention on the table while answering, or turn to face Algernon. Pick one version in your head before you speak."
+        }
+      ]
+    },
+    {
+      "id": "choose-a-beat",
+      "title": "Pick a playable intention",
+      "body": "In a voice over game, the written line gives you the words, not the outcome. Give the character a small job you could actually play out loud.",
+      "items": [
+        {
+          "title": "Get an answer",
+          "body": "If you play Algernon, imagine you want Lane to say exactly what he heard. Give the question room at the end for a reply instead of treating the name as a cue to rush onward."
+        },
+        {
+          "title": "Close the subject",
+          "body": "If you play Lane, imagine you need to get back to setting out tea. Let the sentence end with the matter settled rather than making the final word sound like an invitation to ask more."
+        },
+        {
+          "title": "Cover embarrassment",
+          "body": "Imagine Lane did hear the piano and has no intention of commenting on the playing. Read the courtesy as a way around the question; you don’t have to signal a joke to an audience."
+        },
+        {
+          "title": "Keep the original wording",
+          "body": "If a read feels awkward, resist swapping in an easier phrase. Keeping the script intact lets you find out whether the delivery, rather than a rewrite, can make the exchange sound natural."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Before you leave",
+      "body": "Your audio stays in the current page’s browser memory and clears when you leave or reload. There’s no audio export, so finish listening before you close the page.",
+      "items": [
+        {
+          "title": "Interrupted recording",
+          "body": "A failed recording doesn’t replace an earlier playable take. If you lose microphone access mid-session, check the device before you try to repeat a line."
+        },
+        {
+          "title": "A practice read, not a grade",
+          "body": "There’s no automatic acting score to interpret. For a short listening drill instead, use the [Practice Guide](/practice-guide/)."
+        },
+        {
+          "title": "Site ownership",
+          "body": "Voice Over Game is an independent site run by its owner. See the [privacy details](/privacy/) for how the site handles data other than your recorded audio."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Back to the script",
+      "body": "[Record a line](/#practice)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I bring my own script?",
+      "answer": "No. The practice starts from the script on the page rather than from an imported pack. If you already have a monologue to rehearse, use this as a short warm-up before working on your own material elsewhere."
+    },
+    {
+      "question": "What if I hear room noise over the line?",
+      "answer": "Move away from fans or open windows before making another take. If a desk tap comes through louder than the words, keep your hands off the surface while you read. Listen for the consonants at the end of the line to tell whether the change helped."
+    },
+    {
+      "question": "Do I need to match a video?",
+      "answer": "No. The scene is text-based; there’s no clip clock or lip movement to match. You can let a thought land before the next word instead of timing the line to somebody else’s mouth."
+    },
+    {
+      "question": "Where can I find more structured practice?",
+      "answer": "See [Practice Plus pricing](/pricing/) for themed scene practice. It’s for readers who want fresh material and prompts as part of a regular routine."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Voice Over Game",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I bring my own script?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The practice starts from the script on the page rather than from an imported pack. If you already have a monologue to rehearse, use this as a short warm-up before working on your own material elsewhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I hear room noise over the line?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Move away from fans or open windows before making another take. If a desk tap comes through louder than the words, keep your hands off the surface while you read. Listen for the consonants at the end of the line to tell whether the change helped."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to match a video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The scene is text-based; there’s no clip clock or lip movement to match. You can let a thought land before the next word instead of timing the line to somebody else’s mouth."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find more structured practice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "See Practice Plus pricing for themed scene practice. It’s for readers who want fresh material and prompts as part of a regular routine."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

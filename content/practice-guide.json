@@ -1,0 +1,71 @@
+{
+  "title": "Voice Over Game: Practice Guide",
+  "description": "Practice voice acting alone with a one-change drill: add a pause to a line, listen for it, and decide which read serves the scene.",
+  "h1": "Practice Guide",
+  "heroText": "Change one thing between reads so you can hear what it did. Start with the length of a pause, not a new voice for the character.",
+  "ctas": [
+    {
+      "label": "Try the drill",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "exercise",
+      "title": "Move one beat",
+      "body": "Use Lane’s reply on the home page: “I didn’t think it polite to listen, sir.” Imagine he wants to avoid commenting on how Algernon played.",
+      "steps": [
+        {
+          "title": "Make a baseline",
+          "body": "Read the reply as a matter-of-fact explanation. Say “sir” as you normally would, without holding the gap before it."
+        },
+        {
+          "title": "Hold the gap",
+          "body": "Read it again with a deliberate beat after “listen.” Keep the words at the same volume and pace. Don’t stretch “listen” to create the pause."
+        },
+        {
+          "title": "Check the comparison",
+          "body": "Listen from the first word of each read. Ask where the extra time went: before “sir,” inside a word, or before you started speaking."
+        }
+      ]
+    },
+    {
+      "id": "listen-for",
+      "title": "Decide what the pause does",
+      "body": "Name the effect as if you were Algernon: “That sounded like a routine answer” or “I thought you were choosing how carefully to address me.”",
+      "items": [
+        {
+          "title": "The line sounded over",
+          "body": "If “sir” sounded like an afterthought, shorten the gap next time. Aim for a beat the listener can hear without losing the connection to the rest of the reply."
+        },
+        {
+          "title": "The last word got louder",
+          "body": "Try again before judging the pause. The listener may be reacting to the extra push on “sir” rather than to the silence."
+        },
+        {
+          "title": "You heard the intended shift",
+          "body": "Keep the read that fits Lane’s goal. For another round, try stressing “polite” while leaving the pause alone."
+        },
+        {
+          "title": "Practice material",
+          "body": "When you rehearse outside this exercise, use your own dialogue or material you have permission to perform. Voice Over Game is an independent site run by its owner."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Practice Guide",
+    "url": "https://site.example/practice-guide/",
+    "author": {
+      "@type": "Organization",
+      "name": "Voice Over Game"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Voice Over Game"
+    }
+  }
+}

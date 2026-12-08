@@ -1,0 +1,16 @@
+{
+  "name": "Voice Over Game",
+  "short_name": "Voice Over Game",
+  "description": "Practice English character dialogue in your browser. Record two takes of a line and switch between them to hear what changed.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7ccd5",
+  "theme_color": "#f7ccd5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

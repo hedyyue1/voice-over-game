@@ -1,0 +1,824 @@
+{
+  "title": "Voice Over Game",
+  "description": "Practice English character dialogue in your browser. Record two takes of a line and switch between them to hear what changed.",
+  "brandName": "Voice Over Game",
+  "domain": "voice-over-game.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Voice Over Game: Free Solo Voice Acting Practice",
+    "description": "Play Voice Over Game free. Pick a line of English dialogue, record it twice, and replay either take in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Practice",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "dcde49a16c550de2311b352adb0fe5ecaeb2e0c7a7ccb8f564dd409d66c8f339",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:4f7cdc3699283775e8029f746a34b04fc9789f1bbe85964c07876fd31d13f51d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-08"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Voice Over Game Privacy",
+    "description": "See when Voice Over Game uses your microphone, where takes are kept, and how to make a privacy request.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "03782996ee8dff5d404fcaf300fccfd8cd0687ebb3c1b59553ebff307d29eea0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:83b47ce677c26adc72ec70a3a316eda025d6553b472b5e5890e2f3e4f82b96af",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-08"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Voice Over Game Pricing: Free and Practice Plus",
+    "description": "Check Voice Over Game pricing for free line practice and Practice Plus, including scene access, monthly billing, and yearly savings.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "6365961e2e075881999dfa441c364e9b0a4d22693a06231b6b3f0f1fca13f6af",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:60e2732225b979ec634153258208f90696b50f4b5a5d2c6614843bd13e079b49",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-08"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Voice Over Game Contact",
+    "description": "Contact the owner of Voice Over Game about a recording issue, script feedback, billing, or privacy.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "03685d5ceba3a20ad640cb6b741c237435fde68fb7fa92409563ff9d453b94ed",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:eeab03564060d01d20a1a51b18a89e213684a884ebad029c2f425b2a34f7cdb1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-08"
+  },
+  {
+    "path": "/practice-guide/",
+    "contentKey": "practice-guide",
+    "title": "Voice Over Game: Practice Guide",
+    "description": "Practice voice acting alone with a one-change drill: add a pause to a line, listen for it, and decide which read serves the scene.",
+    "index": false,
+    "canonical": "/practice-guide/",
+    "navLabel": "Practice Guide",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/practice-guide/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e9a2d74a7b8858137de19753a4e92ba1dd4a07e1db35facb311ae3bf8f98a484",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:a593c5ac6116c6a9dc4f0a133f7f7fcd37c4732986f23d5d81a50608ec552278",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-08"
+  }
+],
+  "nav": [
+  {
+    "label": "Practice",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Practice Guide",
+    "href": "/practice-guide/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f7ccd5",
+  "surface": "#fff9fb",
+  "text": "#302129",
+  "accent": "#872648",
+  "font": "Arial, sans-serif"
+},
+  "visual": {
+  "sectionSequence": [
+    "practice",
+    "how-to-practice",
+    "example",
+    "choose-a-beat",
+    "limits",
+    "closing"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.5,
+  "headingWeight": 400,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1184,
+  "colors": {
+    "background": "#f7ccd5",
+    "surface": "#fff9fb",
+    "text": "#302129",
+    "accent": "#872648",
+    "secondary": "#f2e5eb",
+    "gradient": {
+      "angle": 150,
+      "from": "#eab8c4",
+      "to": "#d59aab"
+    },
+    "font": "Arial, sans-serif",
+    "headingFont": "Georgia, serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.85,
+      "group": 1,
+      "section": 1.1
+    },
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.8,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "What changed between your takes?",
+    "lede": "Record a line twice and switch between your readings to hear the pause."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "variant": "两遍实录在同一起点之下对齐",
+        "source": "practice",
+        "capability": "line-takes"
+      },
+      {
+        "type": "steps",
+        "source": "how-to-practice"
+      },
+      {
+        "type": "prose",
+        "source": "example"
+      },
+      {
+        "type": "cards",
+        "source": "choose-a-beat"
+      },
+      {
+        "type": "prose",
+        "source": "limits"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "label": "Send message"
+        },
+        {
+          "type": "prose",
+          "source": "practice-feedback"
+        },
+        {
+          "type": "prose",
+          "source": "billing-and-privacy"
+        },
+        {
+          "type": "prose",
+          "source": "support-scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "microphone-access"
+        },
+        {
+          "type": "prose",
+          "source": "take-storage"
+        },
+        {
+          "type": "prose",
+          "source": "contact-data"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/practice-guide/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "exercise"
+        },
+        {
+          "type": "prose",
+          "source": "listen-for"
+        },
+        {
+          "type": "actions",
+          "label": "Try the drill"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "两遍实录在同一起点之下对齐",
+          "source": "practice",
+          "capability": "line-takes"
+        },
+        {
+          "type": "steps",
+          "source": "how-to-practice"
+        },
+        {
+          "type": "prose",
+          "source": "example"
+        },
+        {
+          "type": "cards",
+          "source": "choose-a-beat"
+        },
+        {
+          "type": "prose",
+          "source": "limits"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "line-takes",
+    "title": "Record a scene",
+    "jtbd": "Record microphone audio for a selected script line, retain its two latest playable takes in browser memory, and let the visitor replay either take from the start of that line.",
+    "inputs": [
+      {
+        "id": "line",
+        "kind": "select",
+        "label": "Script line",
+        "required": true,
+        "options": [
+          {
+            "value": "lane",
+            "label": "Lane’s reply"
+          },
+          {
+            "value": "algernon",
+            "label": "Algernon’s cue"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Your takes",
+      "description": "Up to two playable recordings of this line, each with a play/pause toggle, elapsed time and its own waveform."
+    },
+    "acceptance": [
+      {
+        "id": "compare-two",
+        "given": {
+          "line": "lane"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-recorder]",
+            "attr": "data-state",
+            "value": "recording",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "wait",
+            "ms": 1500
+          },
+          {
+            "do": "click",
+            "target": "Stop recording"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-recorder]",
+            "attr": "data-state",
+            "value": "success",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-recorder]",
+            "attr": "data-state",
+            "value": "recording",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "wait",
+            "ms": 1500
+          },
+          {
+            "do": "click",
+            "target": "Stop recording"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-recorder]",
+            "attr": "data-state",
+            "value": "success",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "assert-count",
+            "target": "[data-take]",
+            "min": 2,
+            "max": 2
+          },
+          {
+            "do": "click",
+            "target": "Play take 1"
+          },
+          {
+            "do": "expect-audio"
+          },
+          {
+            "do": "click",
+            "target": "Play take 2"
+          },
+          {
+            "do": "expect-audio"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Audio stays in this page’s memory and clears when you leave or reload."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Record microphone audio for a selected script line, retain its two latest playable takes in browser memory, and let the visitor replay either take from the start of that line."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6557ea57b4cf99ba368a4a8f649138bdde307191a69f397a15287f8c95a4e7d5",
+  "assetPlan": [
+  {
+    "path": "/images/reading.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A performer reading a script",
+    "source": "https://images.pexels.com/photos/6895792/pexels-photo-6895792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/man-sitting-on-chair-holding-a-script-6895792/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/mic-read.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "A reader speaking into a microphone",
+    "source": "https://images.pexels.com/photos/8348466/pexels-photo-8348466.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/man-in-blue-denim-button-up-vest-holding-microphone-8348466/",
+    "license": "pexels-license",
+    "attribution": "Henri Mathieu-Saint-Laurent via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-to-practice",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/pour.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "Hands pouring tea into a cup",
+    "source": "https://images.pexels.com/photos/33691835/pexels-photo-33691835.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/traditional-tea-pouring-ceremony-outdoors-33691835/",
+    "license": "pexels-license",
+    "attribution": "Sergei Starostin via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "example",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/listening.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "A listener wearing headphones",
+    "source": "https://images.pexels.com/photos/374832/pexels-photo-374832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/man-wearing-black-headphones-374832/",
+    "license": "pexels-license",
+    "attribution": "Burst via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "choose-a-beat",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/pause.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "A performer rehearsing lines",
+    "source": "https://images.pexels.com/photos/6896191/pexels-photo-6896191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/woman-holding-a-script-6896191/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/practice-guide/",
+    "sectionId": "exercise",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/group.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "Actors working from scripts",
+    "source": "https://images.pexels.com/photos/6896184/pexels-photo-6896184.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/group-of-people-discussing-about-the-script-6896184/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/pricing/",
+    "sectionId": "plans",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/device.jpg",
+    "subject": "",
+    "purpose": "",
+    "alt": "Hands adjusting a microphone",
+    "source": "https://images.pexels.com/photos/6878190/pexels-photo-6878190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-man-holding-a-microphone-6878190/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/contact/",
+    "sectionId": "practice-feedback",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/paid-scenes-per-month.svg",
+    "subject": "Paid scenes per month",
+    "purpose": "",
+    "alt": "Paid scenes per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Paid scenes per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/steps-per-scene.svg",
+    "subject": "Steps per scene",
+    "purpose": "",
+    "alt": "Steps per scene",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Steps per scene",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/prompts-per-scene.svg",
+    "subject": "Prompts per scene",
+    "purpose": "",
+    "alt": "Prompts per scene",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Prompts per scene",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/scenes-refreshed-per-month.svg",
+    "subject": "Scenes refreshed per month",
+    "purpose": "",
+    "alt": "Scenes refreshed per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Scenes refreshed per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#f7ccd5;--surface:#fff9fb;--text:#302129;--accent:#872648;--secondary:#f2e5eb;--display:clamp(36px,6vw,84px);--line:clamp(32px,4.6vw,66px);--sub:clamp(24px,3vw,36px);--body:18px;--small:15px;--section:48px}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--background);font:var(--body)/1.5 Arial,sans-serif}h1,h2,h3,blockquote{font-family:Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance}h1{font-size:var(--display);letter-spacing:-.055em}blockquote{font-size:var(--line);letter-spacing:-.035em}h2,h3{font-size:var(--sub)}p,li{max-width:80ch;text-wrap:pretty}small,label,figcaption{font-size:var(--small)}.container{width:min(1184px,calc(100% - 48px));margin-inline:auto}.tool{background:var(--surface);border-radius:12px}.controls{background:var(--secondary);padding:24px}.primary{background:var(--accent);color:white;min-height:48px;padding:0 24px;border:0;border-radius:6px;font:inherit;font-weight:700;cursor:pointer;transition:background 150ms,transform 150ms}.primary:hover{background:#6b1838}.primary:active{background:#511026;transform:scale(.98)}:focus-visible{outline:3px solid #76213f;outline-offset:4px}button:disabled,[aria-disabled=true]{background:#d6c7ce;color:#54464c}select,input,textarea{font:inherit;color:inherit;border:2px solid #805a69;border-radius:6px;padding:8px 16px;background:var(--surface)}select{appearance:none}select:hover,input:hover,textarea:hover{background:#ecd4de}.take{font-variant-numeric:tabular-nums;animation:arrive 180ms ease-out}.take button{background:var(--surface);color:var(--text);border:2px solid #805a69;border-radius:6px;min-height:48px}.take button:hover{background:#e4ccd6}.take button:active{background:#d7b6c5}a{color:inherit;text-underline-offset:4px}@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(max-width:720px){.container{width:calc(100% - 32px)}.primary{width:100%}.controls{padding:16px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "line-takes"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": [],
+  "ogImage": "/images/reading.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Practice",
+    "links": [
+      {
+        "label": "Practice",
+        "href": "/"
+      },
+      {
+        "label": "Practice Guide",
+        "href": "/practice-guide/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      }
+    ]
+  }
+],
+  "footerNote": "Voice Over Game is an independent site run by its owner."
+}

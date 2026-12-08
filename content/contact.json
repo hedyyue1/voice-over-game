@@ -1,0 +1,30 @@
+{
+  "title": "Voice Over Game Contact",
+  "description": "Contact the owner of Voice Over Game about a recording issue, script feedback, billing, or privacy.",
+  "h1": "Contact",
+  "heroText": "Voice Over Game is an independent site run by its owner. Use the form on this page to send a message and leave an email address for a reply.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "practice-feedback",
+      "title": "Recording and script feedback",
+      "body": "For a take that won’t record or play, name the line and tell us your device, browser, what you expected and what happened. For script feedback, point to the cue or pacing that threw you off."
+    },
+    {
+      "id": "billing-and-privacy",
+      "title": "Billing and privacy",
+      "body": "For a subscription or refund request, include the payment reference, not card details. For a privacy request, say which information it concerns and what you want changed or removed."
+    },
+    {
+      "id": "support-scope",
+      "title": "What we can help with",
+      "body": "We handle issues with this site, not casting requests or orders from other games. For rehearsal tips, see the [Practice Guide](/practice-guide/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Voice Over Game Contact",
+    "url": "https://site.example/contact/"
+  }
+}

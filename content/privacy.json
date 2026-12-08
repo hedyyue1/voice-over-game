@@ -1,0 +1,46 @@
+{
+  "title": "Voice Over Game Privacy",
+  "description": "See when Voice Over Game uses your microphone, where takes are kept, and how to make a privacy request.",
+  "h1": "Privacy",
+  "heroText": "Voice Over Game is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "microphone-access",
+      "title": "Microphone access",
+      "body": "To record a line, allow microphone access in your browser. You can revoke that permission in your browser’s site settings."
+    },
+    {
+      "id": "take-storage",
+      "title": "Where takes stay",
+      "body": "Audio from [solo voice acting practice](/) stays in browser memory rather than being uploaded."
+    },
+    {
+      "id": "contact-data",
+      "title": "Messages and privacy requests",
+      "body": "The owner keeps the details you send through the [contact form](/contact/) to handle your request. Use the form to ask about or request deletion of information you’ve sent."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Voice Over Game",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy",
+            "item": "https://site.example/privacy/"
+          }
+        ]
+      }
+    ]
+  }
+}

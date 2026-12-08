@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T10:00:12.891Z",
+  "assets": {
+    "/images/device.jpg": {
+      "path": "/images/device.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#070202",
+        "#130c0b",
+        "#a88477",
+        "#997565",
+        "#261b19"
+      ],
+      "contentDescription": "A person uses both hands to adjust a microphone and its cable on a stand, with papers on the table nearby.",
+      "subjectTags": [
+        "microphone",
+        "hands",
+        "audio",
+        "equipment",
+        "cable"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "052e69816170d189e66902924cab9aec"
+    },
+    "/images/group.jpg": {
+      "path": "/images/group.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#07080c",
+        "#090d12",
+        "#868a82",
+        "#0a1118",
+        "#1a1c1d"
+      ],
+      "contentDescription": "A standing performer gestures with a rolled paper as two seated actors follow along with printed pages on a dark stage.",
+      "subjectTags": [
+        "theater",
+        "actors",
+        "rehearsal",
+        "scripts",
+        "stage"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "213b8daed2c6c764539fb346beaa1f64"
+    },
+    "/images/listening.jpg": {
+      "path": "/images/listening.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#c9c6c4",
+        "#b8b7b7",
+        "#dad7d4",
+        "#d4d1ce",
+        "#c7c2bd"
+      ],
+      "contentDescription": "The back of a person wearing over-ear headphones, centered against a light-colored wall.",
+      "subjectTags": [
+        "headphones",
+        "listener",
+        "person",
+        "audio",
+        "back view"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 93,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "f60e278ba9f53ea7df72ce24f898d34a"
+    },
+    "/images/mic-read.jpg": {
+      "path": "/images/mic-read.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#3c1a0b",
+        "#bbb3a7",
+        "#5c4334",
+        "#997b6a",
+        "#a7a7a5"
+      ],
+      "contentDescription": "A cropped view of a man holding a handheld microphone near his mouth, wearing a denim vest and wristbands.",
+      "subjectTags": [
+        "man",
+        "microphone",
+        "speaking",
+        "denim vest",
+        "hands"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "6f35952d474c4fb60d09130731eb5505"
+    },
+    "/images/pause.jpg": {
+      "path": "/images/pause.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#07080a",
+        "#090d12",
+        "#161615",
+        "#1b242b",
+        "#242c34"
+      ],
+      "contentDescription": "A seated performer holds printed pages while facing another person gesturing with a rolled sheet on a dark stage.",
+      "subjectTags": [
+        "theater",
+        "performers",
+        "rehearsal",
+        "script",
+        "stage"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "f12d0ac2cc73be3547997aa88e63537f"
+    },
+    "/images/pour.jpg": {
+      "path": "/images/pour.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#071713",
+        "#54392b",
+        "#2a2b16",
+        "#5e4738",
+        "#6b513e"
+      ],
+      "contentDescription": "A hand tips a small white teapot as liquid drips toward a glass vessel and strainer on a tea tray.",
+      "subjectTags": [
+        "tea",
+        "teapot",
+        "pouring",
+        "hand",
+        "glass vessel",
+        "tray"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "bb60d17b86dde7fc14847599a7ac20c4"
+    },
+    "/images/reading.png": {
+      "path": "/images/reading.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#070505",
+        "#150b0a",
+        "#191512",
+        "#282625",
+        "#aba899"
+      ],
+      "contentDescription": "A seated man with glasses holds printed pages in a theater with rows of empty seats behind him.",
+      "subjectTags": [
+        "performer",
+        "script",
+        "reading",
+        "theater",
+        "seated man"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T10:00:12.891Z",
+      "sourceEtag": "08fe526b5289c9fa2ad68f47585bf11e"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-08T10:00:12.891Z"
+  }
+}
